@@ -15,56 +15,56 @@
             "name": "Experiment to convert RE to NFA",
             "short-name": "convert-re-to-nfa",
             "repo": "https://github.com/virtual-labs/exp-convert-re-to-nfa-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to convert NFA to RE",
             "short-name": "convert-nfa-to-re",
             "repo": "https://github.com/virtual-labs/exp-convert-nfa-to-re-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to minimize DFA",
             "short-name": "minimize-dfa",
             "repo": "https://github.com/virtual-labs/exp-minimize-dfa-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to identify Context free languages using Pumping lemma",
             "short-name": "context-free-languages-pumping-lemma",
             "repo": "https://github.com/virtual-labs/exp-identify-context-free-languages-using-pumping-lemma-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to identify Regular Language using Pumping lemma",
             "short-name": "regular-language-pumping-lemma",
             "repo": "https://github.com/virtual-labs/exp-identify-regular-language-using-pumping-lemma-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to convert CFG in GNF to NPDA",
             "short-name": "convert-cfg-gnf-to-npda",
             "repo": "https://github.com/virtual-labs/exp-convert-cfg-in-gnf-to-npda-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to convert CFG to CNF and GNF",
             "short-name": "convert-cfg-cnf-gnf",
             "repo": "https://github.com/virtual-labs/exp-convert-cfgto-cnf-and-gnf-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
             "name": "Experiment to Construct Pushdown Automata",
             "short-name": "construct-pushdown-automata",
             "repo": "https://github.com/virtual-labs/exp-construct-pushdown-automata-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         }
     ],
